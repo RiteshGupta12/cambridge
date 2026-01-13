@@ -1,0 +1,351 @@
+/* 
+ * Premium T-Style Carousel Component
+ * Center-focused gallery with partial side previews
+ */
+
+/* Carousel Container */
+.t-carousel-section {
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.t-carousel-wrapper {
+    position: relative;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Main Carousel Container */
+.t-carousel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 500px;
+    padding: 40px 0;
+}
+
+/* Carousel Track - holds all slides */
+.t-carousel-track {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1000px;
+}
+
+/* Individual Slide */
+.t-carousel-slide {
+    position: absolute;
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 0;
+    transform: scale(0.7) translateX(0);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Center/Active Slide */
+.t-carousel-slide.active {
+    position: relative;
+    opacity: 1;
+    transform: scale(1) translateX(0);
+    z-index: 10;
+    pointer-events: auto;
+}
+
+/* Previous Slide (Left Preview) */
+.t-carousel-slide.prev {
+    opacity: 0.6;
+    transform: scale(0.75) translateX(-120%);
+    z-index: 5;
+    pointer-events: auto;
+    filter: brightness(0.8);
+}
+
+/* Next Slide (Right Preview) */
+.t-carousel-slide.next {
+    opacity: 0.6;
+    transform: scale(0.75) translateX(120%);
+    z-index: 5;
+    pointer-events: auto;
+    filter: brightness(0.8);
+}
+
+/* Slide Image Container */
+.t-carousel-slide-inner {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    background: var(--white);
+    width: 700px;
+    max-width: 90vw;
+    height: 450px;
+}
+
+/* Active slide has stronger shadow */
+.t-carousel-slide.active .t-carousel-slide-inner {
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+}
+
+/* Slide Image */
+.t-carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 0;
+}
+
+/* Image Overlay for Text */
+.t-carousel-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(11, 61, 46, 0.95) 0%, rgba(11, 61, 46, 0.7) 50%, transparent 100%);
+    padding: 40px 30px 30px;
+    transform: translateY(0);
+    transition: all 0.4s ease;
+}
+
+/* Overlay Text */
+.t-carousel-caption {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 0;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.t-carousel-description {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
+    margin: 8px 0 0;
+    font-weight: 400;
+}
+
+/* Hide overlay on side previews */
+.t-carousel-slide.prev .t-carousel-overlay,
+.t-carousel-slide.next .t-carousel-overlay {
+    opacity: 0;
+}
+
+/* Hover effect on side previews */
+.t-carousel-slide.prev:hover,
+.t-carousel-slide.next:hover {
+    opacity: 0.85;
+    filter: brightness(1);
+    cursor: pointer;
+    transform: scale(0.78) translateX(-120%);
+}
+
+.t-carousel-slide.next:hover {
+    transform: scale(0.78) translateX(120%);
+}
+
+/* Navigation Arrows */
+.t-carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--white);
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 20;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-size: 1.3rem;
+}
+
+.t-carousel-arrow:hover {
+    background: var(--primary);
+    color: var(--gold);
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.t-carousel-arrow.prev {
+    left: 20px;
+}
+
+.t-carousel-arrow.next {
+    right: 20px;
+}
+
+/* Dots Navigation (Optional) */
+.t-carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 40px;
+}
+
+.t-carousel-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--gray-medium);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.t-carousel-dot:hover {
+    background: var(--gold);
+    transform: scale(1.2);
+}
+
+.t-carousel-dot.active {
+    background: var(--primary);
+    border-color: var(--gold);
+    width: 14px;
+    height: 14px;
+}
+
+/* Loading State */
+.t-carousel.loading {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+    .t-carousel-slide-inner {
+        width: 600px;
+        height: 400px;
+    }
+
+    .t-carousel-slide.prev,
+    .t-carousel-slide.next {
+        transform: scale(0.65) translateX(-110%);
+    }
+
+    .t-carousel-slide.next {
+        transform: scale(0.65) translateX(110%);
+    }
+
+    .t-carousel-arrow {
+        width: 50px;
+        height: 50px;
+        font-size: 1.1rem;
+    }
+
+    .t-carousel-caption {
+        font-size: 1.5rem;
+    }
+}
+
+/* Mobile (< 768px) */
+@media (max-width: 768px) {
+    .t-carousel-section {
+        padding: 60px 0;
+    }
+
+    .t-carousel {
+        min-height: 400px;
+        padding: 20px 0;
+    }
+
+    .t-carousel-slide-inner {
+        width: 100%;
+        max-width: calc(100vw - 40px);
+        height: 350px;
+    }
+
+    /* Hide side previews on mobile */
+    .t-carousel-slide.prev,
+    .t-carousel-slide.next {
+        opacity: 0;
+        transform: scale(0.5) translateX(-200%);
+        pointer-events: none;
+    }
+
+    .t-carousel-slide.next {
+        transform: scale(0.5) translateX(200%);
+    }
+
+    /* Adjust arrows for mobile */
+    .t-carousel-arrow {
+        width: 45px;
+        height: 45px;
+        font-size: 1rem;
+    }
+
+    .t-carousel-arrow.prev {
+        left: 10px;
+    }
+
+    .t-carousel-arrow.next {
+        right: 10px;
+    }
+
+    .t-carousel-caption {
+        font-size: 1.3rem;
+    }
+
+    .t-carousel-description {
+        font-size: 0.85rem;
+    }
+
+    .t-carousel-overlay {
+        padding: 30px 20px 20px;
+    }
+}
+
+/* Extra Small Mobile (< 480px) */
+@media (max-width: 480px) {
+    .t-carousel-slide-inner {
+        height: 300px;
+    }
+
+    .t-carousel-caption {
+        font-size: 1.1rem;
+    }
+
+    .t-carousel-description {
+        font-size: 0.8rem;
+    }
+
+    .t-carousel-arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Accessibility - Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+
+    .t-carousel-slide,
+    .t-carousel-arrow,
+    .t-carousel-dot {
+        transition: none;
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+
+    .t-carousel-slide.prev:hover,
+    .t-carousel-slide.next:hover {
+        transform: scale(0.75) translateX(-120%);
+    }
+
+    .t-carousel-slide.next:hover {
+        transform: scale(0.75) translateX(120%);
+    }
+}

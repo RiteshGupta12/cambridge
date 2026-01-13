@@ -1,13 +1,21 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cambridge International School | Nurturing Global Leaders</title>
+    <title>Cambridge Model Senior Secondary School | Nurturing Global Leaders</title>
     <meta name="description"
-        content="A world-class Cambridge international school dedicated to academic excellence and holistic development.">
+        content="A world-class Cambridge Model Senior Secondary School dedicated to academic excellence and holistic development.">
     <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Carousel CSS -->
+    <link rel="stylesheet" href="css/carousel.css">
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -17,38 +25,125 @@
     <!-- Header / Navigation -->
     <header class="navbar">
         <div class="container">
-            <a href="index.html" class="logo">CAMBRIDGE <span class="text-gold">INTERNATIONAL</span></a>
+            <a href="index.html" class="logo">
+                <div class="logo-text">
+                    <div class="school-name">CAMBRIDGE MODEL SENIOR SECONDARY SCHOOL</div>
+                    <div class="school-address">60 FEET ROAD, KANPUR</div>
+                </div>
+            </a>
             <nav class="nav-links">
+                <div class="mobile-menu-header">
+                    <h3>Cambridge Model Senior Secondary School</h3>
+                    <p>60 Feet Road, Kanpur</p>
+                </div>
                 <a href="index.html">Home</a>
-                <a href="about.html">About Us</a>
-                <a href="academics.html">Academics</a>
-                <a href="admissions.html">Admissions</a>
-                <a href="facilities.html">Facilities</a>
-                <a href="contact.html">Contact</a>
+
+                <div class="nav-item">
+                    <a href="about.html">About Us <i class="fas fa-chevron-down dropdown-icon"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="about.html">An Introduction</a>
+                        <a href="manager.html">Manager's Message</a>
+                        <a href="principal.html">Principal's Message</a>
+                        <a href="teachers.html">Teachers Staff</a>
+                        <a href="parent-teacher-meetings.html">Parent-Teacher Meetings</a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <a href="academics.html">Academics <i class="fas fa-chevron-down dropdown-icon"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="academics.html">Curriculum</a>
+                        <a href="admission-rules.html">Admission Rules</a>
+                        <a href="school-uniform.html">School Uniform</a>
+                        <a href="school-timing.html">School Timing</a>
+                        <a href="examination-promotion.html">Examination & Promotion</a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <a href="student-rules.html">Students & Parents <i
+                            class="fas fa-chevron-down dropdown-icon"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="student-rules.html">Student Rules</a>
+                        <a href="facilities.html">Facilities</a>
+                        <a href="faculty.html">Faculty & Staff</a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <a href="activities.html">Events <i class="fas fa-chevron-down dropdown-icon"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="activities.html">Activities</a>
+                        <a href="gallery.html">Gallery</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </div>
+
+                <a href="contact.html">Contact Us</a>
+
                 <a href="admissions.html" class="btn btn-primary"
                     style="padding: 10px 24px; font-size: 0.85rem;">Admissions Open</a>
             </nav>
-            <div class="mobile-toggle" style="display: none; color: white; font-size: 1.5rem;">
+            <div class="mobile-toggle">
                 <i class="fas fa-bars"></i>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" style="background-image: url('images/hero-bg.png');">
-        <div class="hero-overlay"></div>
+    <!-- Hero Slider Section -->
+    <section class="hero-slider">
+        <div class="slider-container">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <img src="images/slider/2.jpg" alt="Cambridge Model Senior Secondary School Campus">
+                <div class="slide-overlay"></div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide">
+                <img src="images/slider/7.jpg" alt="School Activities and Learning">
+                <div class="slide-overlay"></div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide">
+                <img src="images/slider/10.jpg" alt="Student Life at Cambridge">
+                <div class="slide-overlay"></div>
+            </div>
+            <!-- Slide 4 -->
+            <div class="slide">
+                <img src="images/slider/11.jpg" alt="Academic Excellence">
+                <div class="slide-overlay"></div>
+            </div>
+            <!-- Slide 5 -->
+            <div class="slide">
+                <img src="images/slider/1.jpg" alt="Cambridge School Facilities">
+                <div class="slide-overlay"></div>
+            </div>
+        </div>
+
+        <!-- Hero Content (stays on top of slider) -->
         <div class="container hero-content text-center">
             <span class="hero-subtitle fade-up">ESTD. 1995 | CAMBRIDGE CERTIFIED</span>
-            <h1 class="fade-up" style="font-size: 4.5rem; margin-bottom: 2rem;">Cultivating Intellect,<br>Building
-                Character</h1>
-            <p class="fade-up text-white" style="font-size: 1.2rem; max-width: 650px; margin: 0 auto 2.5rem;">
+            <h1 class="fade-up"
+                style="font-size: 4.5rem; margin-bottom: 2rem; color: #ffffff; text-shadow: 2px 2px 8px rgba(0,0,0,0.5);">
+                Cultivating Intellect,<br>Building Character</h1>
+            <p class="fade-up"
+                style="font-size: 1.2rem; max-width: 650px; margin: 0 auto 2.5rem; color: #f5f5f5; text-shadow: 1px 1px 4px rgba(0,0,0,0.5);">
                 Join a community dedicated to academic excellence, innovation, and global citizenship. Where every
                 child's potential is nurtured through world-class education and values-based learning.
             </p>
-            <div class="fade-up">
-                <a href="admissions.html" class="btn btn-primary" style="margin-right: 15px;">Admissions Open 2026</a>
+            <div class="fade-up hero-buttons">
+                <a href="admissions.html" class="btn btn-primary">Admissions Open 2026</a>
                 <a href="contact.html" class="btn btn-secondary">Schedule a Visit</a>
             </div>
+        </div>
+
+        <!-- Slider Navigation Dots -->
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+            <span class="dot" data-slide="3"></span>
+            <span class="dot" data-slide="4"></span>
         </div>
     </section>
 
@@ -60,7 +155,8 @@
                     <h5 style="color: var(--gold); letter-spacing: 2px;">WELCOME TO EXCELLENCE</h5>
                     <h2 class="text-white">A Legacy of Educational Excellence Since 1995</h2>
                     <p style="color: rgba(255,255,255,0.9); margin-bottom: 20px;">
-                        For over 25 years, Cambridge International School has been at the forefront of transformative
+                        For over 25 years, Cambridge Model Senior Secondary School has been at the forefront of
+                        transformative
                         education. We combine the rigor of the Cambridge curriculum with a nurturing environment that
                         celebrates each student's unique talents and aspirations.
                     </p>
@@ -95,7 +191,8 @@
                 <div class="feature-box fade-up">
                     <div class="icon-box"><i class="fas fa-globe-americas"></i></div>
                     <h4>Globally Recognized Curriculum</h4>
-                    <p>Cambridge International curriculum accepted by top universities worldwide. Our students gain
+                    <p>Cambridge Model Senior Secondary School curriculum accepted by top universities worldwide. Our
+                        students gain
                         qualifications that open doors globally.</p>
                 </div>
                 <div class="feature-box fade-up" style="transition-delay: 0.1s;">
@@ -143,7 +240,8 @@
                     <h5 class="text-gold">OUR CURRICULUM</h5>
                     <h2>The Cambridge Pathway</h2>
                     <p style="margin-bottom: 25px;">
-                        We follow the prestigious Cambridge International curriculum, renowned for developing deep
+                        We follow the prestigious Cambridge Model Senior Secondary School curriculum, renowned for
+                        developing deep
                         subject knowledge, conceptual understanding, and higher-order thinking skills.
                     </p>
                     <div class="pathway-grid">
@@ -354,37 +452,92 @@
     </section>
 
     <!-- Facilities Overview -->
-    <section class="section bg-light">
+    <section class="t-carousel-section bg-light">
         <div class="container">
             <div class="section-header fade-up">
                 <h5>WORLD-CLASS INFRASTRUCTURE</h5>
                 <h2>State-of-the-Art Facilities</h2>
                 <div class="section-line"></div>
+                <p style="max-width: 700px; margin: 20px auto 0; color: var(--text-gray); text-align: center;">
+                    Our campus features modern infrastructure designed to support academic excellence and holistic
+                    development
+                </p>
             </div>
 
-            <div class="grid grid-3">
-                <div class="fade-up">
-                    <img src="https://images.unsplash.com/photo-1568853860007-82d2ac939762?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
-                        alt="Library"
-                        style="border-radius: 8px; height: 250px; object-fit: cover; width: 100%; margin-bottom: 15px;">
-                    <h4>Modern Library</h4>
-                    <p>Over 15,000 books, digital resources, and quiet study spaces to fuel curiosity and research.</p>
+            <div class="t-carousel-wrapper">
+                <div class="t-carousel" data-autoplay="true" data-interval="5000">
+                    <div class="t-carousel-track">
+                        <div class="t-carousel-slide active">
+                            <div class="t-carousel-slide-inner">
+                                <img src="https://images.unsplash.com/photo-1568853860007-82d2ac939762?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Modern Library">
+                                <div class="t-carousel-overlay">
+                                    <h3 class="t-carousel-caption">Modern Library</h3>
+                                    <p class="t-carousel-description">Over 15,000 books and digital resources</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="t-carousel-slide">
+                            <div class="t-carousel-slide-inner">
+                                <img src="https://images.unsplash.com/photo-1576267423445-b2e0074d68a4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Science Laboratory">
+                                <div class="t-carousel-overlay">
+                                    <h3 class="t-carousel-caption">Advanced Laboratories</h3>
+                                    <p class="t-carousel-description">Fully equipped Physics, Chemistry, and Biology
+                                        labs</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="t-carousel-slide">
+                            <div class="t-carousel-slide-inner">
+                                <img src="https://images.unsplash.com/photo-1546519638-68e109498ee2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Sports Complex">
+                                <div class="t-carousel-overlay">
+                                    <h3 class="t-carousel-caption">Sports Complex</h3>
+                                    <p class="t-carousel-description">International standard fields and indoor courts
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="t-carousel-slide">
+                            <div class="t-carousel-slide-inner">
+                                <img src="images/gallery/complab.jpg" alt="Computer Lab">
+                                <div class="t-carousel-overlay">
+                                    <h3 class="t-carousel-caption">Computer Laboratory</h3>
+                                    <p class="t-carousel-description">Latest technology for digital learning</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="t-carousel-slide">
+                            <div class="t-carousel-slide-inner">
+                                <img src="images/gallery/science1.jpg" alt="Science Lab">
+                                <div class="t-carousel-overlay">
+                                    <h3 class="t-carousel-caption">Science Laboratory</h3>
+                                    <p class="t-carousel-description">Hands-on learning in modern labs</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="t-carousel-slide">
+                            <div class="t-carousel-slide-inner">
+                                <img src="images/gallery/school.jpg" alt="School Campus">
+                                <div class="t-carousel-overlay">
+                                    <h3 class="t-carousel-caption">School Campus</h3>
+                                    <p class="t-carousel-description">Spacious and modern infrastructure</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="t-carousel-arrow prev" aria-label="Previous slide">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="t-carousel-arrow next" aria-label="Next slide">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
                 </div>
-                <div class="fade-up" style="transition-delay: 0.1s;">
-                    <img src="https://images.unsplash.com/photo-1576267423445-b2e0074d68a4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
-                        alt="Science Lab"
-                        style="border-radius: 8px; height: 250px; object-fit: cover; width: 100%; margin-bottom: 15px;">
-                    <h4>Advanced Laboratories</h4>
-                    <p>Fully equipped Physics, Chemistry, Biology, and Computer labs for hands-on learning.</p>
-                </div>
-                <div class="fade-up" style="transition-delay: 0.2s;">
-                    <img src="https://images.unsplash.com/photo-1546519638-68e109498ee2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
-                        alt="Sports Complex"
-                        style="border-radius: 8px; height: 250px; object-fit: cover; width: 100%; margin-bottom: 15px;">
-                    <h4>Sports Complex</h4>
-                    <p>International standard fields, indoor courts, swimming pool, and fitness center.</p>
-                </div>
+                <div class="t-carousel-dots"></div>
             </div>
+
             <div class="text-center" style="margin-top: 50px;">
                 <a href="facilities.html" class="btn btn-outline-dark fade-up">Explore All Facilities</a>
             </div>
@@ -417,7 +570,8 @@
                 </div>
                 <div class="testimonial-card fade-up" style="transition-delay: 0.2s;">
                     <p class="testimonial-text">
-                        "Choosing Cambridge International was the best decision for our family. The holistic approach to
+                        "Choosing Cambridge Model Senior Secondary School was the best decision for our family. The
+                        holistic approach to
                         education and the supportive community make it truly special."
                     </p>
                     <p class="testimonial-author">— Dr. & Mrs. Verma, Parents of Grade 5 Student</p>
@@ -471,48 +625,81 @@
     </section>
 
     <!-- Footer -->
-    <footer>
+    <footer class="footer-section">
         <div class="container">
             <div class="footer-grid">
-                <div>
-                    <h3 class="logo" style="margin-bottom: 20px;">CAMBRIDGE <span class="text-gold">INTL</span></h3>
-                    <p style="color: rgba(255,255,255,0.7);">
-                        Empowering students to achieve their full potential through a rigorous international curriculum
-                        and holistic development programs.
-                    </p>
+                <div class="footer-about">
+                    <div class="logo-area">
+                        <img src="images/logo.png" alt="Cambridge Logo" class="footer-logo-img">
+                        <div class="footer-logo-text">
+                            <h3 class="text-white">Cambridge Model</h3>
+                            <h3 class="text-white">Senior Secondary School</h3>
+                        </div>
+                    </div>
+                    <p class="school-desc">Providing world-class education since 2002. Committed to academic excellence,
+                        character development, and holistic growth.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
                 </div>
-                <div>
-                    <h4 class="text-white" style="font-size: 1.2rem;">Quick Links</h4>
-                    <ul style="line-height: 2.2; color: rgba(255,255,255,0.7);">
+
+                <div class="footer-widget">
+                    <h4 class="widget-title">Quick Links</h4>
+                    <ul class="footer-links">
                         <li><a href="about.html">About Us</a></li>
                         <li><a href="academics.html">Academics</a></li>
                         <li><a href="admissions.html">Admissions</a></li>
-                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="faculty.html">Faculty</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
-                <div>
-                    <h4 class="text-white" style="font-size: 1.2rem;">Contact</h4>
-                    <ul style="line-height: 1.8; color: rgba(255,255,255,0.7);">
-                        <li><i class="fas fa-map-marker-alt text-gold"></i> 123 Education Lane, City</li>
-                        <li><i class="fas fa-phone text-gold"></i> +1 234 567 890</li>
-                        <li><i class="fas fa-envelope text-gold"></i> info@cambridge-school.com</li>
+
+                <div class="footer-widget">
+                    <h4 class="widget-title">Important Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="principal.html">Principal's Message</a></li>
+                        <li><a href="manager.html">Management</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
                     </ul>
                 </div>
-                <div>
-                    <h4 class="text-white" style="font-size: 1.2rem;">Admissions</h4>
-                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 20px;">
-                        Applications for 2026 are closing soon.
-                    </p>
-                    <a href="admissions.html" class="btn btn-primary"
-                        style="padding: 10px 20px; font-size: 0.8rem;">Apply Online</a>
+
+                <div class="footer-widget">
+                    <h4 class="widget-title">Contact Information</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>60 Feet Road, Kanpur<br>Uttar Pradesh, India</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+91 9450737689<br>+91 9450337291</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>cambridgemodelschool12@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="far fa-clock"></i>
+                            <span>Mon - Sat: 8:00 AM - 3:00 PM</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
+
             <div class="footer-bottom">
-                &copy; 2026 Cambridge International School. All Rights Reserved.
+                &copy; 2024 Cambridge Model Senior Secondary School. All Rights Reserved.
             </div>
         </div>
     </footer>
 
+    <script src="js/carousel.js"></script>
     <script src="js/main.js"></script>
 </body>
 
