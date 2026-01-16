@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
-<body>
+<body data-page="home">
 
     <!-- Header / Navigation -->
     <header class="navbar">
@@ -618,8 +618,10 @@
             <div style="margin-top: 60px;" class="fade-up">
                 <p class="text-white" style="font-size: 1.2rem; margin-bottom: 25px;"><strong>Admissions for 2026-2027
                         are now open!</strong></p>
-                <a href="admissions.html" class="btn btn-primary" style="margin-right: 15px;">Apply Now</a>
-                <a href="contact.html" class="btn btn-secondary">Book Campus Tour</a>
+                <div class="btn-group">
+                    <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                    <a href="contact.html" class="btn btn-secondary">Book Campus Tour</a>
+                </div>
             </div>
         </div>
     </section>
@@ -696,11 +698,22 @@
             <div class="footer-bottom">
                 &copy; 2024 Cambridge Model Senior Secondary School. All Rights Reserved.
             </div>
+
+            <div class="developer-credit">
+                Website designed & developed by <a href="https://riteshgupta.in/" target="_blank"
+                    rel="noopener noreferrer">Ritesh Gupta</a>
+            </div>
         </div>
     </footer>
 
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919450337291" target="_blank" class="whatsapp-float" aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
     <script src="js/carousel.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
 </body>
 
 </html>

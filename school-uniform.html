@@ -7,6 +7,33 @@
     <title>School Uniform | Cambridge Model Senior Secondary School</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            overflow-x: hidden;
+            max-width: 100vw;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                padding: 0 20px;
+            }
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
 </head>
 
 <body>
@@ -70,163 +97,414 @@
 
                 <a href="admissions.html" class="btn btn-primary"
                     style="padding: 10px 24px; font-size: 0.85rem;">Admissions Open</a>
-            </nav><div class="mobile-toggle">
+            </nav>
+            <div class="mobile-toggle">
                 <i class="fas fa-bars"></i>
             </div>
         </div>
     </header>
 
+    <!-- Hero Section -->
     <section class="page-hero"
-        style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);">
+        style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); padding: 90px 0;">
         <div class="container page-hero-content text-center">
-            <h5 class="text-gold" style="letter-spacing: 2px; margin-bottom: 15px;">DRESS CODE</h5>
-            <h1 class="text-white fade-up">School Uniform Guidelines</h1>
-            <p class="text-white fade-up" style="font-size: 1.2rem; max-width: 700px; margin: 20px auto 0;">Complete
-                uniform requirements for all grades</p>
+            <h5 class="text-gold"
+                style="letter-spacing: 2px; margin-bottom: 15px; font-size: 0.9rem; font-weight: 600;">DRESS CODE</h5>
+            <h1 class="text-white fade-up" style="font-size: 2.8rem; margin-bottom: 20px;">School Uniform Guidelines
+            </h1>
+            <p class="text-white fade-up"
+                style="font-size: 1.1rem; max-width: 650px; margin: 0 auto; line-height: 1.7; opacity: 0.95;">
+                Complete uniform standards for all grades. Which uniform to wear, on which day, in which season.
+            </p>
         </div>
     </section>
 
+    <!-- PG to UKG Uniform -->
     <section class="section bg-white">
         <div class="container">
             <div class="section-header fade-up text-center">
-                <h5>UNIFORM POLICY</h5>
-                <h2>Why Uniform Matters</h2>
+                <h5>PRE-PRIMARY</h5>
+                <h2>PG to UKG Uniform</h2>
                 <div class="section-line"></div>
-                <p style="max-width: 700px; margin: 20px auto 0;">School uniform promotes equality, discipline, and a
-                    sense of belonging among students.</p>
+                <p style="max-width: 700px; margin: 20px auto 0; color: var(--text-gray);">
+                    Simple and comfortable uniform for our youngest learners
+                </p>
             </div>
-            <div class="grid grid-3" style="margin-top: 50px;">
-                <div class="card fade-up text-center">
-                    <div class="icon-box"><i class="fas fa-tshirt"></i></div>
-                    <h4>Summer Uniform</h4>
-                    <p><strong>Boys:</strong> White shirt, grey trousers, school tie, black
-                        shoes<br><strong>Girls:</strong> White shirt, grey skirt, school tie, black shoes</p>
-                </div>
-                <div class="card fade-up text-center" style="transition-delay: 0.1s;">
-                    <div class="icon-box"><i class="fas fa-snowflake"></i></div>
-                    <h4>Winter Uniform</h4>
-                    <p><strong>Boys:</strong> Navy blue blazer, grey trousers, school sweater<br><strong>Girls:</strong>
-                        Navy blue blazer, grey skirt, school sweater</p>
-                </div>
-                <div class="card fade-up text-center" style="transition-delay: 0.2s;">
-                    <div class="icon-box"><i class="fas fa-running"></i></div>
-                    <h4>Sports Uniform</h4>
-                    <p>White t-shirt with school logo, navy blue track pants, white sports shoes</p>
+
+            <div style="margin-top: 50px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                <div class="card fade-up" style="padding: 35px;">
+                    <h3 style="color: var(--primary); margin-bottom: 25px; text-align: center;">Boys & Girls (PG to UKG)
+                    </h3>
+                    <ul
+                        style="list-style: none; padding: 0; line-height: 2.2; color: var(--text-gray); font-size: 1.05rem;">
+                        <li><i class="fas fa-check-circle text-gold" style="margin-right: 12px;"></i> <strong>Red
+                                T-Shirt</strong> (Half Sleeves)</li>
+                        <li><i class="fas fa-check-circle text-gold" style="margin-right: 12px;"></i> <strong>Blue
+                                Denim</strong> (Half)</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Summer Uniform - Class I to XII -->
     <section class="section bg-light">
         <div class="container">
             <div class="section-header fade-up text-center">
-                <h5>GUIDELINES</h5>
-                <h2>Uniform Rules & Regulations</h2>
+                <h5>SUMMER SEASON</h5>
+                <h2>Summer Uniform (Class I to XII)</h2>
                 <div class="section-line"></div>
+                <p style="max-width: 700px; margin: 20px auto 0; color: var(--text-gray);">
+                    Regular uniform for summer months with special Wednesday & Saturday attire
+                </p>
             </div>
-            <div class="grid grid-2" style="margin-top: 50px;">
-                <div class="feature-box fade-up">
-                    <h4><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Daily Requirement</h4>
-                    <p>Students must wear complete school uniform every day. Incomplete uniform is not permitted.</p>
+
+            <div class="grid grid-2" style="margin-top: 50px; gap: 40px;">
+                <!-- Boys Summer Uniform -->
+                <div class="card fade-up" style="padding: 0; overflow: hidden;">
+                    <div style="background: var(--cream); padding: 30px; text-align: center;">
+                        <img src="C:/Users/Ritesh Gupta/.gemini/antigravity/brain/b59c5f86-b536-4234-b778-a39751969d7c/boys_summer_regular_1768302374581.png"
+                            alt="Boys Summer Uniform"
+                            style="width: 100%; max-width: 100%; height: auto; max-height: 450px; object-fit: contain; margin: 0 auto; display: block;">
+                    </div>
+                    <div style="padding: 30px;">
+                        <h3 style="color: var(--primary); margin-bottom: 20px; text-align: center;">Boys - Summer
+                            Uniform</h3>
+                        <h4 style="font-size: 1rem; color: var(--gold); margin-bottom: 15px;">Regular Days:</h4>
+                        <ul
+                            style="list-style: none; padding: 0; line-height: 2; color: var(--text-gray); margin-bottom: 20px;">
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey
+                                half-sleeve shirt</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey full
+                                trouser / White full trouser / Blue denim</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Black leather
+                                lace-up shoes</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey socks
+                                with white stripe</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Tie & Belt
+                                compulsory</li>
+                        </ul>
+                        <h4 style="font-size: 1rem; color: var(--gold); margin-bottom: 15px;">Wednesday & Saturday:</h4>
+                        <ul
+                            style="list-style: none; padding: 0; line-height: 2; color: var(--text-gray); margin-bottom: 20px;">
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Yellow T-shirt
+                            </li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> White shoes &
+                                white socks</li>
+                        </ul>
+                        <h4 style="font-size: 1rem; color: var(--gold); margin-bottom: 15px;">House Days:</h4>
+                        <ul style="list-style: none; padding: 0; line-height: 2; color: var(--text-gray);">
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> House T-shirt
+                            </li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="feature-box fade-up" style="transition-delay: 0.1s;">
-                    <h4><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Cleanliness</h4>
-                    <p>Uniform must be clean, ironed, and well-maintained at all times.</p>
-                </div>
-                <div class="feature-box fade-up" style="transition-delay: 0.2s;">
-                    <h4><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Name Tags</h4>
-                    <p>All uniform items must have the student's name clearly marked.</p>
-                </div>
-                <div class="feature-box fade-up" style="transition-delay: 0.3s;">
-                    <h4><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Footwear</h4>
-                    <p>Black polished shoes for regular uniform, white sports shoes for PE classes.</p>
+
+                <!-- Girls Summer Uniform -->
+                <div class="card fade-up" style="padding: 0; overflow: hidden; transition-delay: 0.1s;">
+                    <div style="background: var(--cream); padding: 30px; text-align: center;">
+                        <img src="C:/Users/Ritesh Gupta/.gemini/antigravity/brain/b59c5f86-b536-4234-b778-a39751969d7c/girls_summer_regular_1768302396782.png"
+                            alt="Girls Summer Uniform"
+                            style="width: 100%; max-width: 100%; height: auto; max-height: 450px; object-fit: contain; margin: 0 auto; display: block;">
+                    </div>
+                    <div style="padding: 30px;">
+                        <h3 style="color: var(--primary); margin-bottom: 20px; text-align: center;">Girls - Summer
+                            Uniform</h3>
+                        <h4 style="font-size: 1rem; color: var(--gold); margin-bottom: 15px;">Regular Days:</h4>
+                        <ul
+                            style="list-style: none; padding: 0; line-height: 2; color: var(--text-gray); margin-bottom: 20px;">
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey
+                                half-sleeve shirt</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Blue denim /
+                                Grey skirt with black shorts / White skirt</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Black buckled
+                                shoes</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey socks
+                                with white stripe</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Two plaits
+                                with black ribbon</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Tie & Belt
+                                compulsory</li>
+                        </ul>
+                        <h4 style="font-size: 1rem; color: var(--gold); margin-bottom: 15px;">Wednesday & Saturday:</h4>
+                        <ul
+                            style="list-style: none; padding: 0; line-height: 2; color: var(--text-gray); margin-bottom: 20px;">
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Yellow T-shirt
+                            </li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> White shoes &
+                                white socks</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> White ribbon
+                                in hair</li>
+                        </ul>
+                        <h4 style="font-size: 1rem; color: var(--gold); margin-bottom: 15px;">House Days:</h4>
+                        <ul style="list-style: none; padding: 0; line-height: 2; color: var(--text-gray);">
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> House T-shirt
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="section bg-primary text-center">
+    <!-- Wednesday & Saturday Special Uniform -->
+    <section class="section bg-white">
         <div class="container">
-            <h2 class="text-white fade-up">Uniform Vendor Information</h2>
-            <p class="text-white fade-up" style="margin: 20px auto 40px; max-width: 600px;">School uniform can be
-                purchased from authorized vendors. Contact school office for vendor details.</p>
-            <div class="fade-up"><a href="contact.html" class="btn btn-primary">Contact School Office</a></div>
+            <div class="section-header fade-up text-center">
+                <h5>SPECIAL DAYS</h5>
+                <h2>Wednesday & Saturday Uniform</h2>
+                <div class="section-line"></div>
+                <p style="max-width: 700px; margin: 20px auto 0; color: var(--text-gray);">
+                    Bright and comfortable uniform for mid-week and weekend classes
+                </p>
+            </div>
+
+            <div style="margin-top: 50px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                <div class="card fade-up" style="padding: 0; overflow: hidden;">
+                    <div style="background: var(--cream); padding: 40px; text-align: center;">
+                        <img src="C:/Users/Ritesh Gupta/.gemini/antigravity/brain/b59c5f86-b536-4234-b778-a39751969d7c/wednesday_saturday_uniform_1768302413613.png"
+                            alt="Wednesday Saturday Uniform"
+                            style="width: 100%; max-width: 100%; height: auto; max-height: 450px; object-fit: contain; margin: 0 auto; display: block;">
+                    </div>
+                    <div style="padding: 30px;">
+                        <h3 style="color: var(--primary); margin-bottom: 20px; text-align: center;">Wednesday & Saturday
+                            Attire</h3>
+                        <ul style="list-style: none; padding: 0; line-height: 2; color: var(--text-gray);">
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> <strong>Yellow
+                                    T-shirt</strong> (Half sleeves)</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey trousers
+                                / Grey skirt</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> <strong>White
+                                    shoes</strong></li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> <strong>White
+                                    socks</strong></li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Girls: White
+                                ribbon in hair</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Winter Uniform - Class I to XII -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header fade-up text-center">
+                <h5>WINTER SEASON</h5>
+                <h2>Winter Uniform (Class I to XII)</h2>
+                <div class="section-line"></div>
+                <p style="max-width: 700px; margin: 20px auto 0; color: var(--text-gray);">
+                    Warm and formal uniform for the winter months
+                </p>
+            </div>
+
+            <div class="grid grid-2" style="margin-top: 50px; gap: 40px;">
+                <!-- Boys Winter Uniform -->
+                <div class="card fade-up" style="padding: 0; overflow: hidden;">
+                    <div style="background: var(--cream); padding: 30px; text-align: center;">
+                        <img src="C:/Users/Ritesh Gupta/.gemini/antigravity/brain/b59c5f86-b536-4234-b778-a39751969d7c/boys_winter_uniform_1768302435163.png"
+                            alt="Boys Winter Uniform"
+                            style="width: 100%; max-width: 100%; height: auto; max-height: 450px; object-fit: contain; margin: 0 auto; display: block;">
+                    </div>
+                    <div style="padding: 30px;">
+                        <h3 style="color: var(--primary); margin-bottom: 20px; text-align: center;">Boys - Winter
+                            Uniform</h3>
+                        <ul style="list-style: none; padding: 0; line-height: 2; color: var(--text-gray);">
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey
+                                full-sleeve shirt</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey full pant
+                                / White full pant</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey half
+                                sweater</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> <strong>Maroon
+                                    blazer</strong></li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Blue coloured
+                                lower & jacket</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey cap</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Black leather
+                                shoes</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Girls Winter Uniform -->
+                <div class="card fade-up" style="padding: 0; overflow: hidden; transition-delay: 0.1s;">
+                    <div style="background: var(--cream); padding: 30px; text-align: center;">
+                        <img src="C:/Users/Ritesh Gupta/.gemini/antigravity/brain/b59c5f86-b536-4234-b778-a39751969d7c/girls_winter_uniform_1768302460525.png"
+                            alt="Girls Winter Uniform"
+                            style="width: 100%; max-width: 100%; height: auto; max-height: 450px; object-fit: contain; margin: 0 auto; display: block;">
+                    </div>
+                    <div style="padding: 30px;">
+                        <h3 style="color: var(--primary); margin-bottom: 20px; text-align: center;">Girls - Winter
+                            Uniform</h3>
+                        <ul style="list-style: none; padding: 0; line-height: 2; color: var(--text-gray);">
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey
+                                full-sleeve shirt</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey skirt
+                                with grey leggings</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> White skirt
+                                with white leggings</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey half
+                                sweater</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> <strong>Maroon
+                                    blazer</strong></li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Blue coloured
+                                lower & jacket</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Grey cap or
+                                scarf</li>
+                            <li><i class="fas fa-check-circle text-gold" style="margin-right: 10px;"></i> Black buckled
+                                shoes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Important Notes -->
+    <section class="section bg-white">
+        <div class="container">
+            <div class="section-header fade-up text-center">
+                <h5>IMPORTANT</h5>
+                <h2>Uniform Requirements</h2>
+                <div class="section-line"></div>
+                <p style="max-width: 700px; margin: 20px auto 0; color: var(--text-gray);">
+                    Essential guidelines that all students must follow
+                </p>
+            </div>
+
+            <div class="grid grid-3" style="margin-top: 50px; gap: 30px;">
+                <div class="card fade-up text-center" style="padding: 35px 25px;">
+                    <div
+                        style="width: 65px; height: 65px; background: var(--cream); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: var(--primary); font-size: 1.6rem;">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h4 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--primary);">Two Sets Compulsory</h4>
+                    <p style="color: var(--text-gray); line-height: 1.7; margin: 0; font-size: 0.95rem;">
+                        Every student must have at least two complete sets of uniform
+                    </p>
+                </div>
+
+                <div class="card fade-up text-center" style="padding: 35px 25px; transition-delay: 0.1s;">
+                    <div
+                        style="width: 65px; height: 65px; background: var(--cream); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: var(--primary); font-size: 1.6rem;">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h4 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--primary);">Hair Must Be Short</h4>
+                    <p style="color: var(--text-gray); line-height: 1.7; margin: 0; font-size: 0.95rem;">
+                        Hair must be cut short throughout the year for all students
+                    </p>
+                </div>
+
+                <div class="card fade-up text-center" style="padding: 35px 25px; transition-delay: 0.2s;">
+                    <div
+                        style="width: 65px; height: 65px; background: var(--cream); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: var(--primary); font-size: 1.6rem;">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h4 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--primary);">Handkerchief & Nails</h4>
+                    <p style="color: var(--text-gray); line-height: 1.7; margin: 0; font-size: 0.95rem;">
+                        Handkerchief and trimmed nails are compulsory for all students
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Uniform Vendor Section -->
+    <section class="section bg-primary text-center" style="padding: 80px 0;">
+        <div class="container">
+            <div class="fade-up">
+                <h5 class="text-gold"
+                    style="letter-spacing: 2px; margin-bottom: 15px; font-size: 0.9rem; font-weight: 600;">PURCHASE
+                    INFORMATION</h5>
+                <h2 class="text-white" style="font-size: 2.5rem; margin-bottom: 20px;">Uniform Vendor Information</h2>
+                <p class="text-white"
+                    style="font-size: 1.1rem; max-width: 650px; margin: 0 auto 40px; opacity: 0.95; line-height: 1.7;">
+                    School uniforms are available through authorized vendors. Contact our school office for vendor
+                    details and sizing information.
+                </p>
+                <a href="contact.html" class="btn btn-primary"
+                    style="background: var(--white); color: var(--primary); border-color: var(--white); padding: 14px 32px; font-size: 1rem;">
+                    <i class="fas fa-phone-alt" style="margin-right: 8px;"></i>Contact School Office
+                </a>
+            </div>
         </div>
     </section>
 
     <footer class="footer-section">
-    <div class="container">
-        <div class="footer-grid">
-            <div class="footer-about">
-                <div class="logo-area">
-                    <img src="images/logo.png" alt="Cambridge Logo" class="footer-logo-img">
-                    <div class="footer-logo-text">
-                        <h3 class="text-white">Cambridge Model</h3>
-                        <h3 class="text-white">Senior Secondary School</h3>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo-area">
+                        <img src="images/logo.png" alt="Cambridge Logo" class="footer-logo-img">
+                        <div class="footer-logo-text">
+                            <h3 class="text-white">Cambridge Model</h3>
+                            <h3 class="text-white">Senior Secondary School</h3>
+                        </div>
+                    </div>
+                    <p class="school-desc">Providing world-class education since 2002. Committed to academic excellence,
+                        character development, and holistic growth.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
-                <p class="school-desc">Providing world-class education since 2002. Committed to academic excellence,
-                    character development, and holistic growth.</p>
-                <div class="social-icons">
-                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+
+                <div class="footer-widget">
+                    <h4 class="widget-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="faculty.html">Faculty</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h4 class="widget-title">Important Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="principal.html">Principal's Message</a></li>
+                        <li><a href="manager.html">Management</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h4 class="widget-title">Contact Information</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>60 Feet Road, Kanpur<br>Uttar Pradesh, India</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+91 9450737689<br>+91 9450337291</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>cambridgemodelschool12@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="far fa-clock"></i>
+                            <span>Mon - Sat: 8:00 AM - 3:00 PM</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
 
-            <div class="footer-widget">
-                <h4 class="widget-title">Quick Links</h4>
-                <ul class="footer-links">
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="academics.html">Academics</a></li>
-                    <li><a href="admissions.html">Admissions</a></li>
-                    <li><a href="faculty.html">Faculty</a></li>
-                    <li><a href="facilities.html">Facilities</a></li>
-                    <li><a href="contact.html">Contact Us</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-widget">
-                <h4 class="widget-title">Important Links</h4>
-                <ul class="footer-links">
-                    <li><a href="principal.html">Principal's Message</a></li>
-                    <li><a href="manager.html">Management</a></li>
-                    <li><a href="achievements.html">Achievements</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="#">Privacy Policy</a></li>
-                    <li><a href="#">Terms & Conditions</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-widget">
-                <h4 class="widget-title">Contact Information</h4>
-                <ul class="footer-contact-list">
-                    <li>
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>60 Feet Road, Kanpur<br>Uttar Pradesh, India</span>
-                    </li>
-                    <li>
-                        <i class="fas fa-phone-alt"></i>
-                        <span>+91 9450737689<br>+91 9450337291</span>
-                    </li>
-                    <li>
-                        <i class="fas fa-envelope"></i>
-                        <span>cambridgemodelschool12@gmail.com</span>
-                    </li>
-                    <li>
-                        <i class="far fa-clock"></i>
-                        <span>Mon - Sat: 8:00 AM - 3:00 PM</span>
-                    </li>
-                </ul>
+            <div class="footer-bottom">
+                &copy; 2024 Cambridge Model Senior Secondary School. All Rights Reserved.
             </div>
         </div>
-
-        <div class="footer-bottom">
-            &copy; 2024 Cambridge Model Senior Secondary School. All Rights Reserved.
-        </div>
-    </div>
-</footer>
+    </footer>
     <script src="js/main.js"></script>
 </body>
 
